@@ -1,10 +1,10 @@
 # This site uses a Postgres database to store all of the sites information. All routes follow RESTful conventions.
 
-## All back end routes will start with '/api'
+* All back end routes will start with '/api'
 
-# All USER routes will start with '/users'
+## All USER routes will start with '/users'
 
-### POST '/signup'
+* POST '/signup'
 - route to create user account 
 
 * POST '/login'
