@@ -4,7 +4,7 @@
 
 ## All USER routes will start with '/users'
 
-* POST '/signup'
+### POST '/signup'
 
 route to create user account 
 
