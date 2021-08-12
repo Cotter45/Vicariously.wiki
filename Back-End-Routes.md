@@ -8,89 +8,89 @@
 
 route to create user account 
 
-* POST '/login'
+### POST '/login'
 
 route to log in user
 
-* GET '/:userId'
+### GET '/:userId'
 
 route to serve a users profile
 
-* GET '/:userId/messages'
+### GET '/:userId/messages'
 
 route to serve messages between logged in user and target user
 
-* POST '/:userId/messages'
+### POST '/:userId/messages'
 
 route to message a target user 
 
-* POST '/:userId/review'
+### POST '/:userId/review'
 
 route to add a user review 
 
-* PUT '/:userId'
+### PUT '/:userId'
 
 route to edit a profile
 
-* PUT '/:userId/reviews/:reviewId'
+### PUT '/:userId/reviews/:reviewId'
 
 route to edit a user review
 
-* DELETE '/:userId'
+### DELETE '/:userId'
 
 route to delete a profile and all associated data
 
-* DELETE '/:userId/reviews/:reviewId'
+### DELETE '/:userId/reviews/:reviewId'
 
 route to delete a user review
 
-### All POSTING routes will start with '/posts'
+## All POSTING routes will start with '/posts'
 
-* GET '/'
+### GET '/'
 
 route to serve most popular posts 
 
-* POST '/new'
+### POST '/new'
 
 route to add new posting
 
-* POST '/search'
+### POST '/search'
 
 route to serve posts by location/category
 
-* GET '/:postId'
+### GET '/:postId'
 
 route to serve specific post info
 
-* POST '/:postId/book'
+### POST '/:postId/book'
 
 route to reserve a post
 
-* POST '/:postId/review'
+### POST '/:postId/review'
 
 route to add posting review
 
-* PUT '/:postId'
+### PUT '/:postId'
 
 route to edit a post
 
-* PUT '/:postId/reviews/:reviewId'
+### PUT '/:postId/reviews/:reviewId'
 
 route to edit a review
 
-* PUT '/:postId/:bookingId'
+### PUT '/:postId/:bookingId'
 
 route to edit a booking, can only be done by owner of posting
 
-* DELETE '/:postId'
+### DELETE '/:postId'
 
 route to delete a posting and all associated data
 
-* DELETE '/:postId/reviews/:reviewId'
+### DELETE '/:postId/reviews/:reviewId'
 
 route to delete a review
 
-* DELETE '/:postId/:bookingId'
+### DELETE '/:postId/:bookingId'
 
 route to remove a booking
 
