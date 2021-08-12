@@ -2,9 +2,9 @@
 
 ## All back end routes will start with '/api'
 
-### All USER routes will start with '/users'
+# All USER routes will start with '/users'
 
-* POST '/signup'
+### POST '/signup'
 - route to create user account 
 
 * POST '/login'
