@@ -1,5 +1,7 @@
 # This site uses a Postgres database to store all of the sites information. All routes follow RESTful conventions.
 
+* This app will use JWT tokens for session authentication
+
 * All back end routes will start with '/api'
 
 ## All USER routes will start with '/users'
