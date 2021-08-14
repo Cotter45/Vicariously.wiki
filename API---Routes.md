@@ -48,7 +48,7 @@ route to serve most popular posts
 
 route to add new posting
 
-### GET '/search'
+### GET '/search/:params'
 
 route to serve posts by location/category
 
