@@ -64,6 +64,10 @@ route to get all of a posts bookings
 
 route to reserve a post
 
+### POST '/booking/:bookingId/confirm'
+
+route to confirm a booking, also creates new message for guest
+
 ### POST '/:postId/review'
 
 route to add posting review
