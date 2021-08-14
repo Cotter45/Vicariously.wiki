@@ -56,6 +56,10 @@ route to serve posts by location/category
 
 route to serve specific post info
 
+### GET '/:postId/bookings'
+
+route to get all of a posts bookings
+
 ### POST '/:postId/book'
 
 route to reserve a post
