@@ -14,6 +14,7 @@
 * Read by anyone
 
 ## Reviews of Users
+* Logged in users can create reviews
 * Read by anyone
 
 ## Search
