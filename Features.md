@@ -6,7 +6,7 @@
 
 ## Bookings
 * Created by logged the logged in user
-* Read by logged the logged in user or owner of post
+* Read by a logged in user with bookings or owner of post with bookings
 * Updated by the owner of post or the logged in user
 * Deleted by the owner of post or the logged in user
 
